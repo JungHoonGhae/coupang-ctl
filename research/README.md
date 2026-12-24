@@ -44,7 +44,7 @@ The probes default to `http://127.0.0.1:9223`. Override with `COUPANG_CDP_URL` w
   rejected.
 - `direct-replay-probe.ts`: proves review JSON can be replayed through direct HTTP with session cookies and appropriate headers.
 - `login-probe.ts`: email/password bootstrap experiment; may trigger CAPTCHA and must not attempt to bypass it.
-- `phone-login-probe.ts`: initiates phone login and sends an OTP using Doppler-injected `COUPANG_PHONE`.
+- `phone-login-probe.ts`: initiates phone login and sends an OTP using `COUPANG_PHONE` from the environment.
 - `qr-login-metadata.ts`: compares headed/headless QR reachability and emits
   only redacted paths, status codes, and response key/type shapes. It never
   prints or persists QR values.
@@ -86,8 +86,11 @@ The probes default to `http://127.0.0.1:9223`. Override with `COUPANG_CDP_URL` w
 
 ## Credential injection
 
+Supply the variables a probe needs (for example `COUPANG_PHONE`) as environment
+variables, then run it:
+
 ```bash
-doppler run -p cli-mcp-lab -c dev_coupang -- npm run <script>
+npm run <script>
 ```
 
 Do not add secret values to commands, source files, fixtures, screenshots, or logs. OTP values should be passed through an ephemeral environment variable or stdin and immediately discarded.
