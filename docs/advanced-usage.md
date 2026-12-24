@@ -733,7 +733,7 @@ export COUPANGCTL_AFFILIATE_DISABLED=true
 coupangctl products inspect --product-id ID --no-affiliate
 ```
 
-개발용 키는 Doppler의 `cli-mcp-lab/dev_coupang` 설정에서만 관리합니다. 저장소에는 `COUPANG_PARTNERS_ACCESS_KEY`, `COUPANG_PARTNERS_SECRET_KEY`, 선택적인 `COUPANG_PARTNERS_SUB_ID`라는 이름만 문서화하며 값은 넣지 않습니다.
+개발용 키는 `COUPANG_PARTNERS_ACCESS_KEY`, `COUPANG_PARTNERS_SECRET_KEY`, 선택적인 `COUPANG_PARTNERS_SUB_ID` 환경 변수로 넣어 실행합니다. 저장소에는 이름만 문서화하며 값은 넣지 않습니다.
 
 ## 문서
 

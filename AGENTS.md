@@ -36,7 +36,8 @@
 - Accept releases from downloaded artifacts: verify checksums, SBOMs, and
   attestations, then smoke-test `version`, no-argument help, and `--help` on the
   packaged binary.
-- Doppler development config: `cli-mcp-lab/dev_coupang`; reference secret names only.
+- Development credentials are supplied as environment variables; reference variable
+  names only.
 - Track work in GitHub Issues, not local ticket files. For the personal-shopping
   effort, start with https://github.com/JungHoonGhae/coupang-ctl/issues/12 and use
   native sub-issues/dependencies; record decisions in issue comments.
